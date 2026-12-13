@@ -1,0 +1,44 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Funded Private Companies & Executives",
+      "transformation": {
+        "fields": [
+          "companyName",
+          "fileDate",
+          "industryGroup",
+          "amountSoldUsd",
+          "totalOfferingUsd",
+          "investorCount",
+          "exemption",
+          "signerName",
+          "signerTitle",
+          "phone",
+          "city",
+          "state",
+          "secUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "companyName": { "label": "Company", "format": "text" },
+          "fileDate": { "label": "Filed", "format": "text" },
+          "industryGroup": { "label": "Industry", "format": "text" },
+          "amountSoldUsd": { "label": "Raised ($)", "format": "number" },
+          "totalOfferingUsd": { "label": "Target ($)", "format": "number" },
+          "investorCount": { "label": "Investors", "format": "number" },
+          "exemption": { "label": "Rule", "format": "text" },
+          "signerName": { "label": "Signer / Exec", "format": "text" },
+          "signerTitle": { "label": "Title", "format": "text" },
+          "phone": { "label": "Phone", "format": "text" },
+          "city": { "label": "City", "format": "text" },
+          "state": { "label": "State", "format": "text" },
+          "secUrl": { "label": "EDGAR XML", "format": "link" }
+        }
+      }
+    }
+  }
+}

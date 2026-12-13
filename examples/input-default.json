@@ -1,0 +1,6 @@
+{
+  "query": "",
+  "daysBack": 14,
+  "excludePooledFunds": true,
+  "maxResults": 15
+}

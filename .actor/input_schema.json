@@ -1,0 +1,87 @@
+{
+  "title": "SEC Form D Startup Funding & Executive Leads API Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "query": {
+      "title": "Search Keyword (Optional)",
+      "type": "string",
+      "description": "Optional full-text keyword across SEC Form D filings (e.g. 'AI', 'Software', 'Biotech', 'Labs', 'Robotics'). Leave blank to pull all latest Form D funding rounds.",
+      "editor": "textfield",
+      "prefill": "",
+      "default": ""
+    },
+    "daysBack": {
+      "title": "Days Back",
+      "type": "integer",
+      "description": "Lookback window in calendar days from today (1 to 90).",
+      "minimum": 1,
+      "maximum": 90,
+      "prefill": 14,
+      "default": 7
+    },
+    "states": {
+      "title": "US States Filter",
+      "type": "array",
+      "description": "Optional 2-letter US state codes (e.g. 'CA', 'NY', 'TX', 'MA', 'WA'). Leave empty for nationwide.",
+      "editor": "stringList",
+      "default": []
+    },
+    "industryGroups": {
+      "title": "Industry Group Filter",
+      "type": "array",
+      "description": "Optional substring match on SEC industryGroupType (e.g. 'Technology', 'Biotechnology', 'Health', 'Commercial', 'Real Estate'). Leave empty for all industries.",
+      "editor": "stringList",
+      "default": []
+    },
+    "excludePooledFunds": {
+      "title": "Exclude Pooled Investment Funds / Hedge Funds",
+      "type": "boolean",
+      "description": "Skip Pooled Investment Fund filings so results focus on operating startups and private companies raising capital.",
+      "default": true
+    },
+    "minAmountSoldUsd": {
+      "title": "Minimum Amount Raised (USD)",
+      "type": "number",
+      "description": "Only return filings reporting at least this USD amount already sold (e.g. 500000 for $500k+ rounds).",
+      "minimum": 0,
+      "default": 0
+    },
+    "includeAmendments": {
+      "title": "Include Form D/A Amendments",
+      "type": "boolean",
+      "description": "Include Form D/A amendment filings alongside initial Form D filings.",
+      "default": false
+    },
+    "onlyNew": {
+      "title": "Only Return New Filings (Delta Monitor)",
+      "type": "boolean",
+      "description": "Persist seen SEC accession numbers in a named Apify Key-Value Store so daily scheduled runs only emit and charge for newly filed Form D rounds.",
+      "default": false
+    },
+    "stateStoreName": {
+      "title": "State Key-Value Store Name",
+      "type": "string",
+      "description": "Named Apify Key-Value Store used to persist seen SEC accession numbers when onlyNew is enabled.",
+      "editor": "textfield",
+      "default": "sec-form-d-seen"
+    },
+    "maxResults": {
+      "title": "Max Filings",
+      "type": "integer",
+      "description": "Maximum number of enriched Form D filings to return (1 to 300).",
+      "minimum": 1,
+      "maximum": 300,
+      "prefill": 15,
+      "default": 25
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrency",
+      "type": "integer",
+      "description": "Maximum concurrent SEC EDGAR XML fetches (1 to 5 to stay safely inside SEC fair-access rate limits).",
+      "minimum": 1,
+      "maximum": 5,
+      "default": 4
+    }
+  }
+}
