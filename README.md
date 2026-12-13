@@ -62,7 +62,7 @@ Try a free live browser lookup (no signup) at **[vimplement-tools.pages.dev/sec-
 https://mcp.apify.com/?actors=vimplement/sec-form-d-startup-funding-leads-api
 ```
 
-Grab ready-to-import **n8n funding-alert workflows & 12-Actor MCP configs** in [vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit).
+Grab **ready-to-import n8n workflows & MCP configs for all 14 zero-proxy Actors** in [vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit), or try all 10 free live browser checkers at [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev).
 
 ---
 

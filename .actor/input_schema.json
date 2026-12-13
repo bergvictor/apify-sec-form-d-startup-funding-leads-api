@@ -38,6 +38,7 @@
       "title": "Exclude Pooled Investment Funds / Hedge Funds",
       "type": "boolean",
       "description": "Skip Pooled Investment Fund filings so results focus on operating startups and private companies raising capital.",
+      "prefill": true,
       "default": true
     },
     "minAmountSoldUsd": {
@@ -45,6 +46,7 @@
       "type": "number",
       "description": "Only return filings reporting at least this USD amount already sold (e.g. 500000 for $500k+ rounds).",
       "minimum": 0,
+      "prefill": 100000,
       "default": 0
     },
     "includeAmendments": {
