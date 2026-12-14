@@ -62,15 +62,23 @@ Try a free live browser lookup (no signup) at **[vimplement-tools.pages.dev/sec-
 https://mcp.apify.com/?actors=vimplement/sec-form-d-startup-funding-leads-api
 ```
 
-Grab **[15 Free n8n Workflows](https://github.com/bergvictor/vimplement-mcp-toolkit)** & Claude/Cursor MCP configs for all **[16+ Zero-Proxy Apify APIs](https://apify.com/vimplement)**, or try all **[14 Free Live Browser Tools](https://vimplement-tools.pages.dev)**.
+## Official Global MCP Registry & Interactive Setup Hubs
+
+Connect this Actor alongside all **20 Zero-Proxy Apify APIs** in seconds:
+
+- **Official Global MCP Registry:** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
+- **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Cursor, VS Code, Windsurf, and n8n.
+- **20 Free Importable n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
+- **19 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup live checkers including our [SEC Form D Startup Funding Lookup](https://vimplement-tools.pages.dev/sec-form-d-lookup/).
+- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom VC / Slack / HubSpot / Clay / n8n setup](https://www.vimplement.com/en/book?need=weekly-workflow&service=aiAutomation) — live in 48 hours, fixed price, no retainers.
 
 ---
 
-### More Fast Zero-Proxy Actors by Victor (`vimplement`)
+### More Fast Zero-Proxy APIs by Victor (`vimplement` — 20 Total)
+- **[SEC Form 4 Insider Buying & Selling API](https://apify.com/vimplement/sec-form-4-insider-trading-api)** (`$6/1k`) — Real-time CEO/CFO insider buys & 10b5-1 flags
+- **[SEC Form 13F Hedge Fund & Institutional Holdings API](https://apify.com/vimplement/sec-form-13f-holdings-api)** (`$6/1k`) — Quarterly institutional equity & options holdings
 - **[SAM.gov US Federal Contracts & Contracting Officers API](https://apify.com/vimplement/sam-gov-federal-contracts-api)** (`$5/1k`) — Active RFPs & direct `.gov`/`.mil` officer emails
 - **[Kalshi & Polymarket Prediction Markets API](https://apify.com/vimplement/kalshi-polymarket-prediction-markets-api)** (`$4/1k`) — Live YES/NO odds, spreads & volume
 - **[Website Contact, Pixel & Tech Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher)** (`$5/1k`) — Emails, phones, 21+ pixels & tech stack
 - **[B2B Email MX/SPF/DMARC Verifier](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier)** (`$3/1k`) — Live deliverability & provider check
-- **[PDF & Document to Markdown](https://apify.com/vimplement/document-to-markdown)** (`$4/1k`) — OCR, tables & RAG chunks
-
-> **Need a custom Slack/HubSpot/Clay daily alert pipeline?** Book a $299 flat 48h setup: https://www.vimplement.com/en/book?need=weekly-workflow&service=aiAutomation
+- **[Browse all 20 Zero-Proxy Apify APIs](https://apify.com/vimplement)** — SEC EDGAR, GovCon, FDA, jobs, docs, lead gen & AI search
