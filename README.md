@@ -1,5 +1,8 @@
 # SEC Form D Startup Funding & Executive Leads API (EDGAR)
 
+[![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/RHzTYgUIXi0/maxresdefault.jpg)](https://youtu.be/RHzTYgUIXi0)
+> **Watch the live walkthrough:** [SEC Form D Startup Funding & CEO Leads API ($8/1k vs $80/1k | n8n + MCP Demo)](https://youtu.be/RHzTYgUIXi0)
+
 Fast, zero-proxy **SEC EDGAR Form D private startup funding scraper** — extract newly funded startups, exact USD raised, founder & executive names, phone numbers, industry group, Rule 506(b)/506(c) exemption, and investor counts at **`$8 / 1,000` filings** (10x cheaper than `$80/1k` scrapers).
 
 Try a free live browser lookup (no signup) at **[vimplement-tools.pages.dev/sec-form-d-lookup/](https://vimplement-tools.pages.dev/sec-form-d-lookup/)**, then automate daily VC/B2B funding alerts here.
