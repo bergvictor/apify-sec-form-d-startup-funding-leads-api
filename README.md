@@ -7,7 +7,7 @@ Fast, zero-proxy **SEC EDGAR Form D private startup funding scraper** — extrac
 
 > **Try free & compare before you automate:**
 > - **Free Live Browser Checker (zero signup):** [Free SEC Form D Startup Funding Lookup](https://vimplement-tools.pages.dev/sec-form-d-lookup/)
-> - **BOFU API Comparison:** [SEC EDGAR API Alternative (Form D, 4, 8-K & 13F vs Incumbents)](https://vimplement-tools.pages.dev/sec-edgar-api-alternative/)
+> - **BOFU Comparison & Guide:** [SEC EDGAR API Alternative (Form D, 4, 8-K & 13F vs Incumbents)](https://vimplement-tools.pages.dev/sec-edgar-api-alternative/) · [SEC Form D Startup Funding Leads & n8n Guide](https://vimplement-tools.pages.dev/guides/sec-form-d-startup-funding-leads-n8n/)
 > - **Ecosystem & Setup:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Done-For-You 48h Pipeline Setup (`$299` flat)](https://vimplement-tools.pages.dev/dfy-setup/?preset=sec)
 
 ## Why Use This API vs `$80/1k` Scrapers, Crunchbase & PitchBook
