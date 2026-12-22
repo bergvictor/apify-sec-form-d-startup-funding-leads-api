@@ -7,8 +7,8 @@ Fast, zero-proxy **SEC EDGAR Form D private startup funding scraper** — extrac
 
 > **Try free & compare before you automate:**
 > - **Free Live Browser Checker (zero signup):** [Free SEC Form D Startup Funding Lookup](https://vimplement-tools.pages.dev/sec-form-d-lookup/)
-> - **BOFU Comparison & Guide:** [SEC EDGAR API Alternative (Form D, 4, 8-K & 13F vs Incumbents)](https://vimplement-tools.pages.dev/sec-edgar-api-alternative/) · [SEC Form D Startup Funding Leads & n8n Guide](https://vimplement-tools.pages.dev/guides/sec-form-d-startup-funding-leads-n8n/)
-> - **Ecosystem & Setup:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Done-For-You 48h Pipeline Setup (`$299` flat)](https://vimplement-tools.pages.dev/dfy-setup/?preset=sec)
+> - **Technical Guide & Comparison:** [SEC Form D Startup Funding Leads & n8n Guide](https://vimplement-tools.pages.dev/guides/sec-form-d-startup-funding-leads-n8n/) · [SEC EDGAR API Alternative (Form D, 4, 8-K & 13F vs Incumbents)](https://vimplement-tools.pages.dev/sec-edgar-api-alternative/)
+> - **Ecosystem & Setup:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Async Done-For-You 48h Setup (`$299` flat)](https://vimplement-tools.pages.dev/dfy-setup/?preset=sec)
 
 ## Why Use This API vs `$80/1k` Scrapers, Crunchbase & PitchBook
 
@@ -40,7 +40,7 @@ Add this to Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf (or genera
 ```
 
 - **n8n Synchronous Endpoint:** `POST https://api.apify.com/v2/acts/vimplement~sec-form-d-startup-funding-leads-api/run-sync-get-dataset-items`
-- **Done-For-You 48h SEC Funding Pipeline (`$299` flat):** [Get daily Form D alerts wired into Slack, HubSpot, Clay, or n8n](https://vimplement-tools.pages.dev/dfy-setup/?preset=sec) — `$0` retainer.
+- **Optional Done-For-You 48h Async SEC Funding Pipeline (`$299` flat):** [Request an async daily Form D alerts pipeline wired into Slack, HubSpot, Clay, or n8n](https://vimplement-tools.pages.dev/dfy-setup/?preset=sec) — `$0` retainer, no calls required.
 
 ## What This Actor Extracts
 
@@ -101,8 +101,9 @@ Connect this Actor alongside all **22 Live APIs** in seconds:
 - **Official Global MCP Registry (`v1.22.0`):** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
 - **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, and n8n.
 - **22 Free MIT n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
+- **Technical Guide:** [SEC Form D Startup Funding Leads & n8n Guide](https://vimplement-tools.pages.dev/guides/sec-form-d-startup-funding-leads-n8n/) — filter operating startups vs pooled funds and route newly funded CEOs into Slack, HubSpot, or Clay.
 - **22 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup live checkers including our [SEC Form D Startup Funding Lookup](https://vimplement-tools.pages.dev/sec-form-d-lookup/).
-- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom VC / Slack / HubSpot / Clay / n8n setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=sec) — live in 48 hours, fixed price, no retainers.
+- **Optional Done-For-You 48h Async Pipeline Setup (`$299` flat):** [Request an async Form D / VC / Slack / HubSpot / Clay / n8n setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=sec) — delivered async in 48 hours, fixed price, no calls or retainers.
 
 ---
 
