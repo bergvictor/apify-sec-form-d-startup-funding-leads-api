@@ -1,9 +1,9 @@
 # SEC Form D Startup Funding & Executive Leads API (EDGAR)
 
 [![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/RHzTYgUIXi0/maxresdefault.jpg)](https://youtu.be/RHzTYgUIXi0)
-> **Watch the live walkthrough:** [SEC Form D Startup Funding & CEO Leads API ($8/1k vs $80/1k | n8n + MCP Demo)](https://youtu.be/RHzTYgUIXi0)
+> **Watch the live walkthrough:** [SEC Form D Startup Funding & CEO Leads API ($4/1k vs $80/1k | n8n + MCP Demo)](https://youtu.be/RHzTYgUIXi0)
 
-Fast, zero-proxy **SEC EDGAR Form D private startup funding scraper** — extract newly funded startups, exact USD raised, founder & executive names, phone numbers, industry group, Rule 506(b)/506(c) exemption, and investor counts at **`$8 / 1,000` filings** (`$0.008/filing`, `$0/mo` minimum — 10x cheaper than `$80/1k` scrapers).
+Fast, zero-proxy **SEC EDGAR Form D private startup funding scraper** — extract newly funded startups, exact USD raised, founder & executive names, phone numbers, industry group, Rule 506(b)/506(c) exemption, and investor counts at **`$4 / 1,000` filings** (`$0.004/filing` on Free; down to **`$2.40 / 1,000`** on Gold — up to 40% off, `$0.00005` start, `$0/mo` minimum — 20x cheaper than `$80/1k` scrapers).
 
 > **Try free & compare before you automate:**
 > - **Free Live Browser Checker (zero signup):** [Free SEC Form D Startup Funding Lookup](https://vimplement-tools.pages.dev/sec-form-d-lookup/)
@@ -14,7 +14,7 @@ Fast, zero-proxy **SEC EDGAR Form D private startup funding scraper** — extrac
 
 | Feature | This Actor (`vimplement`) | `$80/1k` Form D Scrapers | Crunchbase / PitchBook |
 | --- | --- | --- | --- |
-| **Pricing** | **`$8 / 1,000` filings** (`$0.008/filing`, `$0/mo`) | `$80 / 1,000` (10x higher) | Paid annual / enterprise seat contracts |
+| **Pricing** | **`$4 / 1,000` filings** (`$0.004/filing`; Gold **`$2.40/1k`**, `$0.00005` start, `$0/mo`) | `$80 / 1,000` (20x higher) | Paid annual / enterprise seat contracts |
 | **Data Source & Freshness** | **Direct SEC EDGAR EFTS + `primary_doc.xml` (zero lag)** | SEC EDGAR | Self-reported / PR-delayed rounds |
 | **Proxies / API Keys** | **None required** | Varies by vendor | Paid seat & API tier gating |
 | **Startup-Only & Exec Leads** | **`excludePooledFunds`, `minAmountSoldUsd`, CEOs & phones** | Often bills hedge funds too | Limited raw Form D XML export |
@@ -52,8 +52,17 @@ Add this to Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf (or genera
 
 ## Transparent Pay-Per-Event Pricing
 
-- **Actor start:** `$0.001`
-- **Per extracted Form D filing (`filing-extracted`):** `$0.008` (`$8` per `1,000` filings — filtered-out pooled funds and already-seen `onlyNew` filings are free).
+- **Actor start (`apify-actor-start`):** `$0.00005` per run (per GB memory, min 1 event)
+- **Per extracted Form D filing (`filing-extracted`):** filtered-out pooled funds and already-seen `onlyNew` filings are free, with automatic Apify tier discounts up to **40% off**
+
+| Apify Plan Tier | Per Form D Filing (`filing-extracted`) | Per 1,000 Filings | Volume Discount |
+| --- | --- | --- | --- |
+| **FREE** | `$0.004` | **`$4.00`** | Standard |
+| **BRONZE** | `$0.0034` | **`$3.40`** | 15% off |
+| **SILVER** | `$0.0028` | **`$2.80`** | 30% off |
+| **GOLD / PLATINUM / DIAMOND** | `$0.0024` | **`$2.40`** | **40% off** |
+
+> **Cost example:** Pulling `1,000` freshly funded startup Form D filings with CEO names & direct phones costs **`$4.00`** on Free (or **`$2.40`** on Gold) + `$0.00005` start — 20x–33x cheaper than `$80/1k` Form D scrapers.
 
 ## Example Input
 
@@ -108,10 +117,10 @@ Connect this Actor alongside all **22 Live APIs** in seconds:
 ---
 
 ### More Fast Zero-Proxy APIs by Victor (`vimplement` — 22 Live APIs)
-- **[SEC Form 4 Insider Buying & Selling API](https://apify.com/vimplement/sec-form-4-insider-trading-api)** (`$6/1k`) — Real-time CEO/CFO insider buys & 10b5-1 flags
-- **[SEC Form 13F Hedge Fund & Institutional Holdings API](https://apify.com/vimplement/sec-form-13f-hedge-fund-holdings-api)** (`$6/1k`) — Quarterly institutional equity & options holdings
-- **[SAM.gov US Federal Contracts & Contracting Officers API](https://apify.com/vimplement/sam-gov-federal-contracts-api)** (`$5/1k`) — Active RFPs & direct `.gov`/`.mil` officer emails
-- **[Kalshi & Polymarket Prediction Markets API](https://apify.com/vimplement/kalshi-polymarket-prediction-markets-api)** (`$4/1k`) — Live YES/NO odds, spreads & volume
-- **[Website Contact, Pixel & Tech Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher)** (`$5/1k`) — Emails, phones, 21+ pixels & tech stack
-- **[B2B Email MX/SPF/DMARC Verifier](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier)** (`$3/1k`) — Live deliverability & provider check
+- **[SEC Form 4 Insider Buying & Selling API](https://apify.com/vimplement/sec-form-4-insider-trading-api)** (`$3.50/1k`) — Real-time CEO/CFO insider buys & 10b5-1 flags
+- **[SEC Form 13F Hedge Fund & Institutional Holdings API](https://apify.com/vimplement/sec-form-13f-hedge-fund-holdings-api)** (`$3/1k`) — Quarterly institutional equity & options holdings
+- **[SAM.gov US Federal Contracts & Contracting Officers API](https://apify.com/vimplement/sam-gov-federal-contracts-api)** (`$3/1k`) — Active RFPs & direct `.gov`/`.mil` officer emails
+- **[Kalshi & Polymarket Prediction Markets API](https://apify.com/vimplement/kalshi-polymarket-prediction-markets-api)** (`$2.50/1k`) — Live YES/NO odds, spreads & volume
+- **[Website Contact, Pixel & Tech Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher)** (`$2/1k`) — Emails, phones, 21+ pixels & tech stack
+- **[B2B Email MX/SPF/DMARC Verifier](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier)** (`$1.50/1k`) — Live deliverability & provider check
 - **[Browse all 22 Zero-Proxy Apify APIs](https://apify.com/vimplement)** — SEC EDGAR, GovCon, FDA, jobs, docs, lead gen & AI search
