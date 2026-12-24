@@ -2,7 +2,7 @@
   "actorSpecification": 1,
   "name": "sec-form-d-startup-funding-leads-api",
   "title": "SEC Form D Startup Funding & Executive Leads API (EDGAR)",
-  "description": "Fast zero-proxy SEC EDGAR Form D private startup funding scraper: exact USD raised, founder/executive names, phone numbers, industry, Rule 506(b)/506(c) exemption, state & excludePooledFunds filter with onlyNew monitoring at $8/1k (10x cheaper).",
+  "description": "Fast zero-proxy SEC EDGAR Form D private startup funding scraper: exact USD raised, founder/executive names, phone numbers, industry, Rule 506(b)/506(c) exemption, state & excludePooledFunds filter with onlyNew monitoring at $4/1k (20x cheaper).",
   "version": "1.0",
   "buildTag": "latest",
   "minMemoryMbytes": 256,
